@@ -1,3 +1,1 @@
-{"timestamp": "10:22:00.390", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720]}
-{"timestamp": "10:22:01.359", "elapsed_s": 2, "frame": 120, "screen_size": [1280, 720]}
-{"timestamp": "10:22:02.338", "elapsed_s": 3, "frame": 180, "screen_size": [1280, 720]}
+{"timestamp": "10:31:53.025", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
